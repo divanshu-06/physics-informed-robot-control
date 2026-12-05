@@ -1,0 +1,66 @@
+{
+  "model": {
+    "nv": 4,
+    "timestep": 0.002,
+    "armature": [
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "frictionloss": [
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "damping": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "joint_range": [
+      [
+        -3.14159,
+        3.14159
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        -1.5,
+        1.4
+      ],
+      [
+        -1.7,
+        1.97
+      ]
+    ],
+    "link_mass": [
+      0.0984068,
+      0.138509,
+      0.132746,
+      0.143276
+    ]
+  },
+  "zero_torque_1s_q": [
+    0.0,
+    0.39,
+    0.402,
+    -0.133
+  ],
+  "gravity_comp_3s_drift_rad": 0.0,
+  "locked_gripper_max_rel_accel_diff": 3.1316786241739526e-06,
+  "locked_gripper_median_rel_accel_diff": 2.403261132706279e-07,
+  "analytical_vs_mujoco": {
+    "mass_matrix_max_abs_err": 4.163336342344337e-17,
+    "rigid_body_torque_max_abs_err": 4.440892098500626e-16,
+    "mj_inverse_vs_applied_torque_max_abs_err": 5.551115123125783e-16,
+    "full_vs_mj_inverse_rmse": 0.017709313322860607,
+    "full_vs_mj_inverse_max": 0.19546459033686425,
+    "urdf_vs_mj_inverse_rmse": 0.2685786380086464,
+    "armature_share_of_M_diag": 0.9463608824302875
+  }
+}

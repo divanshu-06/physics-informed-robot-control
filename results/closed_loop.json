@@ -1,0 +1,391 @@
+{
+ "gains": {
+  "KP": 49.0,
+  "KD": 14.0
+ },
+ "cases": {
+  "Nominal": {
+   "Analytical (URDF)": [
+    {
+     "joint_rmse_rad": 0.2995669308841561,
+     "ee_rmse_mm": 82.02154007343063,
+     "ee_max_mm": 108.90298713729109,
+     "torque_rms": 0.20627691154243752,
+     "torque_step_rms": 0.002157099163794259,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Analytical (full)": [
+    {
+     "joint_rmse_rad": 0.0009784964864249005,
+     "ee_rmse_mm": 0.20743900235875867,
+     "ee_max_mm": 0.34943037846599034,
+     "torque_rms": 0.4205645014648858,
+     "torque_step_rms": 0.025001454052730382,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP": [
+    {
+     "joint_rmse_rad": 0.003991837940848535,
+     "ee_rmse_mm": 1.4622098070735576,
+     "ee_max_mm": 3.300375325961329,
+     "torque_rms": 0.42003770489551767,
+     "torque_step_rms": 0.023839421975647687,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.0030203952558147513,
+     "ee_rmse_mm": 1.1918561868527024,
+     "ee_max_mm": 2.8623315642888425,
+     "torque_rms": 0.42050952915536144,
+     "torque_step_rms": 0.024288467662302946,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.002765451597907479,
+     "ee_rmse_mm": 0.8660633029694356,
+     "ee_max_mm": 2.077145892211653,
+     "torque_rms": 0.4188045812837186,
+     "torque_step_rms": 0.02448237066556809,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP (10k)": [
+    {
+     "joint_rmse_rad": 0.0034451131601439516,
+     "ee_rmse_mm": 1.039530158044841,
+     "ee_max_mm": 2.110163938473186,
+     "torque_rms": 0.42077805754922915,
+     "torque_step_rms": 0.02330734713703818,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.002671131430841398,
+     "ee_rmse_mm": 1.2957120988971695,
+     "ee_max_mm": 3.0655957287101363,
+     "torque_rms": 0.4191109434721878,
+     "torque_step_rms": 0.024912943181603777,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.003381453616997498,
+     "ee_rmse_mm": 1.5289114398922317,
+     "ee_max_mm": 3.5633292684046984,
+     "torque_rms": 0.42061564539235397,
+     "torque_step_rms": 0.024869110044925292,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "DeLaN": [
+    {
+     "joint_rmse_rad": 0.0020917691418749058,
+     "ee_rmse_mm": 0.9240921426234557,
+     "ee_max_mm": 1.2652504184967726,
+     "torque_rms": 0.4203901991710378,
+     "torque_step_rms": 0.024792082643517985,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.0016752328771595703,
+     "ee_rmse_mm": 0.6206496143361773,
+     "ee_max_mm": 0.8835421892578244,
+     "torque_rms": 0.42057637999028624,
+     "torque_step_rms": 0.024827128605744198,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.0019014346966397077,
+     "ee_rmse_mm": 0.5497234329919427,
+     "ee_max_mm": 0.926727530630714,
+     "torque_rms": 0.4204698962370951,
+     "torque_step_rms": 0.02472640824706517,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ]
+  },
+  "Fast": {
+   "Analytical (URDF)": [
+    {
+     "joint_rmse_rad": 0.297512633337549,
+     "ee_rmse_mm": 79.11228528598265,
+     "ee_max_mm": 101.60691184327838,
+     "torque_rms": 0.21405003441044118,
+     "torque_step_rms": 0.007781468080986514,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Analytical (full)": [
+    {
+     "joint_rmse_rad": 0.0038009082223965226,
+     "ee_rmse_mm": 0.6176264778736441,
+     "ee_max_mm": 0.982658618277954,
+     "torque_rms": 1.4215067110524269,
+     "torque_step_rms": 0.1426660885194989,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP": [
+    {
+     "joint_rmse_rad": 0.00986346783705025,
+     "ee_rmse_mm": 3.4216863735366396,
+     "ee_max_mm": 6.606672619974815,
+     "torque_rms": 1.4332009629826807,
+     "torque_step_rms": 0.14586786961438425,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.007218759677420129,
+     "ee_rmse_mm": 2.572044309756428,
+     "ee_max_mm": 4.87644855638458,
+     "torque_rms": 1.4306641257710118,
+     "torque_step_rms": 0.14435576481374873,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.007026762973245764,
+     "ee_rmse_mm": 2.4775981164525382,
+     "ee_max_mm": 4.8054807450298505,
+     "torque_rms": 1.4271823125285084,
+     "torque_step_rms": 0.14450552159161584,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP (10k)": [
+    {
+     "joint_rmse_rad": 0.009869023588813683,
+     "ee_rmse_mm": 4.193747786349264,
+     "ee_max_mm": 7.75253847909509,
+     "torque_rms": 1.432285976111626,
+     "torque_step_rms": 0.1433497896279901,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.00791353939211148,
+     "ee_rmse_mm": 4.545435063080582,
+     "ee_max_mm": 7.972900393181137,
+     "torque_rms": 1.4231981858225746,
+     "torque_step_rms": 0.14370024583661012,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.006680346189884802,
+     "ee_rmse_mm": 2.4025413665533137,
+     "ee_max_mm": 4.605987175782588,
+     "torque_rms": 1.4248183494541473,
+     "torque_step_rms": 0.14207693256745482,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "DeLaN": [
+    {
+     "joint_rmse_rad": 0.005342571851889727,
+     "ee_rmse_mm": 1.245096824743878,
+     "ee_max_mm": 1.9731194417026916,
+     "torque_rms": 1.42772029187917,
+     "torque_step_rms": 0.14390838932736677,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.004901930091957693,
+     "ee_rmse_mm": 1.005716069108141,
+     "ee_max_mm": 1.5387005895759776,
+     "torque_rms": 1.4280736469219284,
+     "torque_step_rms": 0.14392472586720356,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.004986794327627623,
+     "ee_rmse_mm": 1.108673277041843,
+     "ee_max_mm": 1.7047753323524348,
+     "torque_rms": 1.4272193784635403,
+     "torque_step_rms": 0.1437094866039187,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ]
+  },
+  "Payload 100 g": {
+   "Analytical (URDF)": [
+    {
+     "joint_rmse_rad": 0.3682956285000041,
+     "ee_rmse_mm": 154.93553026323264,
+     "ee_max_mm": 197.238615299854,
+     "torque_rms": 0.21471165279882395,
+     "torque_step_rms": 0.001603232035081667,
+     "saturated_fraction": 0.0,
+     "contact": true
+    }
+   ],
+   "Analytical (full)": [
+    {
+     "joint_rmse_rad": 0.03018944483927822,
+     "ee_rmse_mm": 20.001397687004594,
+     "ee_max_mm": 20.89616535955292,
+     "torque_rms": 0.5016050837746517,
+     "torque_step_rms": 0.024914011379752448,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP": [
+    {
+     "joint_rmse_rad": 0.02902783729392818,
+     "ee_rmse_mm": 19.175378082121167,
+     "ee_max_mm": 21.225673088228984,
+     "torque_rms": 0.5012599384799864,
+     "torque_step_rms": 0.023705166036536315,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.029235320430524864,
+     "ee_rmse_mm": 19.369820681072195,
+     "ee_max_mm": 21.915881257515284,
+     "torque_rms": 0.5017352896438019,
+     "torque_step_rms": 0.023971862402492432,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.02945502325476594,
+     "ee_rmse_mm": 19.494700922793857,
+     "ee_max_mm": 21.161241288599463,
+     "torque_rms": 0.5003073055034696,
+     "torque_step_rms": 0.025026722268317585,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "Black-box MLP (10k)": [
+    {
+     "joint_rmse_rad": 0.029169809946387893,
+     "ee_rmse_mm": 19.23501805010693,
+     "ee_max_mm": 20.965665243080846,
+     "torque_rms": 0.5025813995032306,
+     "torque_step_rms": 0.023522161797039802,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.02867960123208936,
+     "ee_rmse_mm": 19.021362137258343,
+     "ee_max_mm": 20.811113019897434,
+     "torque_rms": 0.5005534009979729,
+     "torque_step_rms": 0.02498967787921132,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.028510573379118716,
+     "ee_rmse_mm": 18.870472399413956,
+     "ee_max_mm": 20.375393056777508,
+     "torque_rms": 0.5013150884745627,
+     "torque_step_rms": 0.0246401656609107,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ],
+   "DeLaN": [
+    {
+     "joint_rmse_rad": 0.030997555094380073,
+     "ee_rmse_mm": 20.549250899899555,
+     "ee_max_mm": 21.781124527167293,
+     "torque_rms": 0.5014278394360926,
+     "torque_step_rms": 0.024811999682008333,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.03075260606894734,
+     "ee_rmse_mm": 20.379395582157965,
+     "ee_max_mm": 21.53065294870161,
+     "torque_rms": 0.5015955362030743,
+     "torque_step_rms": 0.024849716287079028,
+     "saturated_fraction": 0.0,
+     "contact": false
+    },
+    {
+     "joint_rmse_rad": 0.030045663584272058,
+     "ee_rmse_mm": 19.94046317058684,
+     "ee_max_mm": 21.421671579284943,
+     "torque_rms": 0.5016172787737405,
+     "torque_step_rms": 0.024723108829594203,
+     "saturated_fraction": 0.0,
+     "contact": false
+    }
+   ]
+  }
+ },
+ "reference": {
+  "Nominal": {
+   "period_s": 3.5,
+   "payload_kg": 0.0,
+   "peak_speed": [
+    0.95,
+    1.57,
+    1.29,
+    2.14
+   ],
+   "peak_speed_over_training_max": [
+    0.34,
+    0.6,
+    0.61,
+    0.83
+   ]
+  },
+  "Fast": {
+   "period_s": 1.8,
+   "payload_kg": 0.0,
+   "peak_speed": [
+    1.86,
+    3.05,
+    2.52,
+    4.16
+   ],
+   "peak_speed_over_training_max": [
+    0.66,
+    1.17,
+    1.18,
+    1.62
+   ]
+  },
+  "Payload 100 g": {
+   "period_s": 3.5,
+   "payload_kg": 0.1,
+   "peak_speed": [
+    0.95,
+    1.57,
+    1.29,
+    2.14
+   ],
+   "peak_speed_over_training_max": [
+    0.34,
+    0.6,
+    0.61,
+    0.83
+   ]
+  }
+ }
+}

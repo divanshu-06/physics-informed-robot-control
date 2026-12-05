@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated data (recreate with: python scripts/02_generate_data.py)
+data/
+
+# Large intermediate outputs
+results/closed_loop_runs.npz
+figures/*.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
